@@ -37,7 +37,7 @@ function addToAlbum(){
     row.insertCell().textContent = counter;
     row.insertCell().textContent = sticker;
     row.insertCell().textContent = rar;
-    row.classList.add(rarity);
+    row.classList.add(rar);
 }
 
 btn.addEventListener("click", addToAlbum);

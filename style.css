@@ -4,6 +4,13 @@ body {
   margin: 40px;
 }
 
+.Pospolite td {background-color: #a5a5a5;}
+.Niepospolite td {background-color: #49e568;}
+.Rzadki td {background-color: #1599eb;}
+.Epicki td {background-color: #cc50dd;}
+.Legendarny td {background-color: #dab944;}
+
+
 table { margin: 20px auto; border-collapse: collapse; }
 th, td { border: 1px solid #333; padding: 8px 16px; }
 
